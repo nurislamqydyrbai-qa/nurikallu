@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nexus — Будущее уже здесь</title>
+  <meta name="description" content="Nexus — современная платформа нового поколения. Откройте мир инноваций, технологий и красоты." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#" class="nav-logo" id="nav-logo">
+        <span class="logo-icon">⬡</span>
+        <span class="logo-text">Nexus</span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#features" id="nav-features">Возможности</a></li>
+        <li><a href="#stats" id="nav-stats">Статистика</a></li>
+        <li><a href="#cards" id="nav-cards">Продукты</a></li>
+        <li><a href="#contact" id="nav-contact">Контакты</a></li>
+      </ul>
+      <a href="#contact" class="btn-nav" id="btn-nav-cta">Начать</a>
+      <button class="burger" id="burger-btn" aria-label="Меню">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <div class="orb orb-1"></div>
+      <div class="orb orb-2"></div>
+      <div class="orb orb-3"></div>
+      <div class="grid-overlay"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge" id="hero-badge">
+        <span class="badge-dot"></span>
+        Новое поколение технологий
+      </div>
+      <h1 class="hero-title" id="hero-title">
+        Будущее<br />
+        <span class="gradient-text">начинается</span><br />
+        здесь
+      </h1>
+      <p class="hero-subtitle" id="hero-subtitle">
+        Nexus — платформа, которая объединяет людей, идеи и технологии.<br />
+        Создавайте невозможное. Воплощайте мечты в реальность.
+      </p>
+      <div class="hero-actions" id="hero-actions">
+        <a href="#features" class="btn-primary" id="btn-explore">Исследовать</a>
+        <a href="#cards" class="btn-secondary" id="btn-demo">Смотреть демо</a>
+      </div>
+      <div class="hero-stats" id="hero-stats">
+        <div class="hstat">
+          <span class="hstat-num" data-target="2.4">0</span><span class="hstat-suf">M+</span>
+          <span class="hstat-label">Пользователей</span>
+        </div>
+        <div class="hstat-divider"></div>
+        <div class="hstat">
+          <span class="hstat-num" data-target="99.9">0</span><span class="hstat-suf">%</span>
+          <span class="hstat-label">Uptime</span>
+        </div>
+        <div class="hstat-divider"></div>
+        <div class="hstat">
+          <span class="hstat-num" data-target="150">0</span><span class="hstat-suf">+</span>
+          <span class="hstat-label">Стран</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-visual" id="hero-visual">
+      <div class="floating-card fc-1">
+        <div class="fc-icon">🤖</div>
+        <div class="fc-text">
+          <strong>AI Engine</strong>
+          <span>Online · 100%</span>
+        </div>
+        <div class="fc-badge active">Активен</div>
+      </div>
+      <div class="floating-card fc-2">
+        <div class="fc-icon">🔐</div>
+        <div class="fc-text">
+          <strong>Шифрование</strong>
+          <span>AES-256</span>
+        </div>
+        <div class="fc-badge secure">Защищён</div>
+      </div>
+      <div class="floating-card fc-3">
+        <div class="fc-icon">⚡</div>
+        <div class="fc-text">
+          <strong>Скорость</strong>
+          <span>12ms latency</span>
+        </div>
+        <div class="fc-badge fast">Быстро</div>
+      </div>
+      <div class="orb-center">
+        <div class="orb-ring r1"></div>
+        <div class="orb-ring r2"></div>
+        <div class="orb-ring r3"></div>
+        <div class="orb-core">⬡</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="features" id="features">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Почему Nexus?</span>
+        <h2 class="section-title">Всё что нужно<br /><span class="gradient-text">в одной платформе</span></h2>
+        <p class="section-sub">Мощные инструменты, интуитивный интерфейс и бесконечные возможности для роста вашего бизнеса.</p>
+      </div>
+      <div class="features-grid" id="features-grid">
+        <div class="feature-card fc-big" id="feat-1">
+          <div class="feat-glow"></div>
+          <div class="feat-icon">🧠</div>
+          <h3>Искусственный интеллект</h3>
+          <p>Наш AI анализирует данные в реальном времени, предлагает умные решения и автоматизирует рутинные процессы.</p>
+          <div class="feat-tags">
+            <span>Machine Learning</span>
+            <span>NLP</span>
+            <span>Computer Vision</span>
+          </div>
+        </div>
+        <div class="feature-card" id="feat-2">
+          <div class="feat-glow"></div>
+          <div class="feat-icon">🌐</div>
+          <h3>Глобальная сеть</h3>
+          <p>Серверы в 40+ дата-центрах по всему миру обеспечивают молниеносный отклик.</p>
+        </div>
+        <div class="feature-card" id="feat-3">
+          <div class="feat-glow"></div>
+          <div class="feat-icon">🔒</div>
+          <h3>Безопасность</h3>
+          <p>Военный уровень шифрования и zero-trust архитектура защищают каждый байт данных.</p>
+        </div>
+        <div class="feature-card" id="feat-4">
+          <div class="feat-glow"></div>
+          <div class="feat-icon">📊</div>
+          <h3>Аналитика</h3>
+          <p>Визуализируйте данные в красивых дашбордах. Принимайте решения на основе фактов.</p>
+        </div>
+        <div class="feature-card fc-big fc-right" id="feat-5">
+          <div class="feat-glow"></div>
+          <div class="feat-icon">🚀</div>
+          <h3>Масштабируемость</h3>
+          <p>От стартапа до корпорации — Nexus растёт вместе с вами. Не нужно менять инфраструктуру при росте.</p>
+          <div class="feat-bar-wrap">
+            <div class="feat-bar-label"><span>Нагрузка</span><span>98%</span></div>
+            <div class="feat-bar"><div class="feat-bar-fill" style="--w:98%"></div></div>
+            <div class="feat-bar-label"><span>Скорость</span><span>99%</span></div>
+            <div class="feat-bar"><div class="feat-bar-fill" style="--w:99%"></div></div>
+            <div class="feat-bar-label"><span>Надёжность</span><span>99.9%</span></div>
+            <div class="feat-bar"><div class="feat-bar-fill" style="--w:99.9%"></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section class="stats-section" id="stats">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-item" id="stat-1">
+          <div class="stat-num" data-target="2400000">0</div>
+          <div class="stat-label">Активных пользователей</div>
+        </div>
+        <div class="stat-item" id="stat-2">
+          <div class="stat-num" data-target="8500">0</div>
+          <div class="stat-label">Корпоративных клиентов</div>
+        </div>
+        <div class="stat-item" id="stat-3">
+          <div class="stat-num" data-target="150">0</div>
+          <div class="stat-label">Стран присутствия</div>
+        </div>
+        <div class="stat-item" id="stat-4">
+          <div class="stat-num" data-target="47">0</div>
+          <div class="stat-label">Наград индустрии</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCT CARDS -->
+  <section class="cards-section" id="cards">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Наши продукты</span>
+        <h2 class="section-title">Выберите <span class="gradient-text">свой план</span></h2>
+        <p class="section-sub">Гибкие тарифы для любых задач. Начните бесплатно, масштабируйтесь по мере роста.</p>
+      </div>
+      <div class="pricing-grid" id="pricing-grid">
+        <div class="pricing-card" id="price-starter">
+          <div class="plan-name">Starter</div>
+          <div class="plan-price"><span class="currency">₸</span>0<span class="period">/мес</span></div>
+          <div class="plan-desc">Идеально для начала пути</div>
+          <ul class="plan-features">
+            <li><span class="check">✓</span>До 1 000 запросов/день</li>
+            <li><span class="check">✓</span>5 проектов</li>
+            <li><span class="check">✓</span>Базовая аналитика</li>
+            <li><span class="check">✓</span>Email поддержка</li>
+            <li class="disabled"><span class="cross">✗</span>AI-модуль</li>
+            <li class="disabled"><span class="cross">✗</span>API доступ</li>
+          </ul>
+          <a href="#contact" class="plan-btn" id="btn-starter">Начать бесплатно</a>
+        </div>
+        <div class="pricing-card featured" id="price-pro">
+          <div class="plan-badge">Популярный</div>
+          <div class="plan-name">Pro</div>
+          <div class="plan-price"><span class="currency">₸</span>14 900<span class="period">/мес</span></div>
+          <div class="plan-desc">Для растущих команд</div>
+          <ul class="plan-features">
+            <li><span class="check">✓</span>Неограниченные запросы</li>
+            <li><span class="check">✓</span>50 проектов</li>
+            <li><span class="check">✓</span>Расширенная аналитика</li>
+            <li><span class="check">✓</span>Приоритетная поддержка 24/7</li>
+            <li><span class="check">✓</span>AI-модуль</li>
+            <li><span class="check">✓</span>Полный API доступ</li>
+          </ul>
+          <a href="#contact" class="plan-btn plan-btn-primary" id="btn-pro">Выбрать Pro</a>
+        </div>
+        <div class="pricing-card" id="price-enterprise">
+          <div class="plan-name">Enterprise</div>
+          <div class="plan-price"><span class="currency"></span>Custom<span class="period"></span></div>
+          <div class="plan-desc">Для крупных организаций</div>
+          <ul class="plan-features">
+            <li><span class="check">✓</span>Безлимитно всё</li>
+            <li><span class="check">✓</span>Выделенные серверы</li>
+            <li><span class="check">✓</span>SLA 99.99%</li>
+            <li><span class="check">✓</span>Персональный менеджер</li>
+            <li><span class="check">✓</span>On-premise развёртывание</li>
+            <li><span class="check">✓</span>Кастомные интеграции</li>
+          </ul>
+          <a href="#contact" class="plan-btn" id="btn-enterprise">Связаться с нами</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials" id="testimonials">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Отзывы</span>
+        <h2 class="section-title">Что говорят <span class="gradient-text">клиенты</span></h2>
+      </div>
+      <div class="testi-grid" id="testi-grid">
+        <div class="testi-card" id="testi-1">
+          <div class="testi-quote">"</div>
+          <p>Nexus полностью изменил подход нашей команды к работе. Скорость и надёжность на высшем уровне. Рекомендую всем!</p>
+          <div class="testi-author">
+            <div class="testi-avatar">А</div>
+            <div>
+              <strong>Алибек Джаксыбеков</strong>
+              <span>CTO, TechKZ</span>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card" id="testi-2">
+          <div class="testi-quote">"</div>
+          <p>Интеграция заняла всего 2 часа. AI-модуль автоматизировал 40% наших рабочих процессов. Потрясающий результат!</p>
+          <div class="testi-author">
+            <div class="testi-avatar" style="background:linear-gradient(135deg,#f093fb,#f5576c)">М</div>
+            <div>
+              <strong>Мадина Сейткали</strong>
+              <span>Product Manager, Kaspi</span>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card" id="testi-3">
+          <div class="testi-quote">"</div>
+          <p>Лучшая платформа на рынке СНГ. Поддержка отвечает моментально, функционал покрывает все наши потребности.</p>
+          <div class="testi-author">
+            <div class="testi-avatar" style="background:linear-gradient(135deg,#4facfe,#00f2fe)">Д</div>
+            <div>
+              <strong>Данияр Ахметов</strong>
+              <span>CEO, StartupAlmaty</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="contact-wrap">
+        <div class="contact-info" id="contact-info">
+          <span class="section-tag">Контакты</span>
+          <h2 class="section-title">Готовы <span class="gradient-text">начать?</span></h2>
+          <p>Свяжитесь с нами сегодня и получите бесплатную консультацию. Наша команда поможет выбрать оптимальное решение.</p>
+          <div class="contact-details">
+            <div class="contact-item" id="contact-email">
+              <span class="cicon">📧</span>
+              <a href="mailto:hello@nexus.kz">hello@nexus.kz</a>
+            </div>
+            <div class="contact-item" id="contact-phone">
+              <span class="cicon">📱</span>
+              <a href="tel:+77001234567">+7 700 123 45 67</a>
+            </div>
+            <div class="contact-item" id="contact-location">
+              <span class="cicon">📍</span>
+              <span>Алматы, Казахстан</span>
+            </div>
+          </div>
+        </div>
+        <form class="contact-form" id="contact-form" onsubmit="handleSubmit(event)">
+          <div class="form-group">
+            <label for="name-input">Имя</label>
+            <input type="text" id="name-input" placeholder="Ваше имя" required />
+          </div>
+          <div class="form-group">
+            <label for="email-input">Email</label>
+            <input type="email" id="email-input" placeholder="your@email.com" required />
+          </div>
+          <div class="form-group">
+            <label for="message-input">Сообщение</label>
+            <textarea id="message-input" rows="4" placeholder="Расскажите о вашем проекте..." required></textarea>
+          </div>
+          <button type="submit" class="btn-primary btn-full" id="submit-btn">
+            <span>Отправить сообщение</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+          </button>
+          <div class="form-success" id="form-success">
+            ✅ Сообщение отправлено! Мы свяжемся с вами в течение 24 часов.
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer" id="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#" class="nav-logo">
+            <span class="logo-icon">⬡</span>
+            <span class="logo-text">Nexus</span>
+          </a>
+          <p>Платформа нового поколения для бизнеса и технологий.</p>
+          <div class="social-links">
+            <a href="#" class="social-btn" id="social-tg" aria-label="Telegram">✈</a>
+            <a href="#" class="social-btn" id="social-inst" aria-label="Instagram">◈</a>
+            <a href="#" class="social-btn" id="social-li" aria-label="LinkedIn">in</a>
+          </div>
+        </div>
+        <div class="footer-links-group">
+          <h4>Продукт</h4>
+          <ul>
+            <li><a href="#features" id="footer-feat">Возможности</a></li>
+            <li><a href="#cards" id="footer-price">Цены</a></li>
+            <li><a href="#" id="footer-docs">Документация</a></li>
+            <li><a href="#" id="footer-api">API</a></li>
+          </ul>
+        </div>
+        <div class="footer-links-group">
+          <h4>Компания</h4>
+          <ul>
+            <li><a href="#" id="footer-about">О нас</a></li>
+            <li><a href="#" id="footer-blog">Блог</a></li>
+            <li><a href="#" id="footer-careers">Карьера</a></li>
+            <li><a href="#contact" id="footer-contact">Контакты</a></li>
+          </ul>
+        </div>
+        <div class="footer-links-group">
+          <h4>Правовое</h4>
+          <ul>
+            <li><a href="#" id="footer-privacy">Конфиденциальность</a></li>
+            <li><a href="#" id="footer-terms">Условия</a></li>
+            <li><a href="#" id="footer-cookie">Cookie</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Nexus. Все права защищены.</p>
+        <p>Сделано с ❤️ в Казахстане</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursor-follower"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
